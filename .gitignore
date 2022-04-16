@@ -51,7 +51,6 @@ artifacts
 
 # misc
 .DS_Store
-.env*
 
 # debug
 npm-debug.log*
@@ -66,7 +65,6 @@ yarn-error.log*
 *.stackdump
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -76,7 +74,6 @@ cache
 artifacts
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -84,3 +81,7 @@ typechain
 #Hardhat files
 cache
 artifacts
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
